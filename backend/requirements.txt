@@ -3,3 +3,5 @@ uvicorn[standard]
 python-dotenv
 requests
 boto3
+requests
+pydantic
